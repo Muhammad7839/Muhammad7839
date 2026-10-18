@@ -60,6 +60,8 @@ Relaunching soon · [Source code](https://github.com/Muhammad7839/FitGPT)
 
 Completed the final LaunchCode Agentic Engineering capstone by turning FitGPT's AURA workflow into a repeatable engineering paved road. The work includes repository-scoped instructions, deterministic evaluation gates, traceable CI evidence, architecture decisions, an operations runbook, stakeholder documentation, and a reproducible submission package.
 
+Measured results: evaluation quality 44/48 to 48/48, model cost down 19%, model time down 41%. Demo: https://youtu.be/WxEXCWC75vs
+
 [Source code](https://github.com/Muhammad7839/AuraForge)
 
 ### [Zowe Client Java SDK](https://github.com/Muhammad7839/zowe-client-java-sdk): Linux Foundation LFX
