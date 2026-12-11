@@ -1,39 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="196" viewBox="0 0 240 196" role="img" aria-label="3 merged pull requests: Zowe Client Java SDK, v7.0.0, LFX Mentorship">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="216" viewBox="0 0 240 216" role="img" aria-label="3 merged pull requests: Zowe Client Java SDK, v7.0.0, LFX Mentorship">
   <title>3 merged pull requests: Zowe Client Java SDK, v7.0.0, LFX Mentorship</title>
   <defs>
     <linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070707"/><stop offset="1" stop-color="#000000"/></linearGradient>
-    <radialGradient id="gtr" cx="228" cy="0" r="149" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-    <radialGradient id="gbl" cx="12" cy="196" r="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.045"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-    <clipPath id="pclip"><rect width="240" height="196" rx="24"/></clipPath>
+    <radialGradient id="gtr" cx="220" cy="0" r="144" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gbl" cx="12" cy="190" r="116" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.045"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <clipPath id="pclip"><rect width="232" height="190" rx="24"/></clipPath>
+    <filter id="mb" filterUnits="userSpaceOnUse" x="-30" y="-30" width="292" height="250"><feGaussianBlur stdDeviation="7"/></filter><mask id="ns" maskUnits="userSpaceOnUse" x="0" y="0" width="232" height="190"><rect width="232" height="190" fill="#fff"/><g filter="url(#mb)"><rect x="8" y="16" width="216" height="156" rx="14" fill="#000"/></g></mask>
   </defs>
   <style>
     .serif { font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif; }
     .sans { font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .s0 { animation: tw 9s ease-in-out infinite; }
-    .s1 { animation: tw 13s ease-in-out infinite; }
-    .s2 { animation: tw 17s ease-in-out infinite; }
-    @keyframes tw { 0%,100% { opacity: .25; } 50% { opacity: .9; } }
-    @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; } }
+    .t0 { animation: tw 9s ease-in-out infinite; }
+    .t1 { animation: tw 13s ease-in-out infinite; }
+    .t2 { animation: tw 17s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+    .dr0 { animation: dr0 160s linear infinite; }
+    .dr1 { animation: dr1 100s linear infinite; }
+    .dr2 { animation: dr2 70s linear infinite; }
+    @keyframes dr0 { to { transform: translateX(-320px); } }
+    @keyframes dr1 { to { transform: translateX(-400px); } }
+    @keyframes dr2 { to { transform: translateX(-480px); } }
+    .gl { animation: gb 28s ease-in-out infinite; }
+    @keyframes gb { 0%,100% { opacity: .72; } 50% { opacity: 1; } }
+    .fl { animation: fl 11.0s ease-in-out infinite; animation-delay: -0.0s; }
+    @keyframes fl { 0%,100% { transform: translateY(3px); } 50% { transform: translateY(-4px); } }
+    .nm { animation: nm 8.0s ease-in-out infinite; animation-delay: -0.0s; }
+    @keyframes nm { 0%,100% { transform: translateY(-1.5px); } 50% { transform: translateY(1.5px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .dr0, .dr1, .dr2, .fl, .nm, .shoot, .sh, .spark, .rd { animation: none; }
+      .shoot, .sh, .spark { opacity: 0; }
+      .t0, .t1, .t2 { animation-duration: 40s; }
+      .neb, .neb2 { animation-name: nebR; }
+      
+    }
+    @keyframes nebR { 0%,100% { opacity: .85; } 50% { opacity: 1; } }
   </style>
-  <g clip-path="url(#pclip)">
-    <rect width="240" height="196" fill="url(#pbg)"/>
-    <rect width="240" height="196" fill="url(#gtr)"/>
-    <rect width="240" height="196" fill="url(#gbl)"/>
-  </g>
-  <g clip-path="url(#pclip)">
-    <circle class="s0" cx="47" cy="39" r="0.7" fill="#f7fbff" opacity="0.34" style="animation-delay:-2.3s"/>
-    <circle class="s1" cx="19" cy="37" r="1.0" fill="#f7fbff" opacity="0.29" style="animation-delay:-10.2s"/>
-    <circle class="s2" cx="43" cy="25" r="1.5" fill="#f7fbff" opacity="0.21" style="animation-delay:-12.1s"/>
-    <circle class="s0" cx="155" cy="25" r="0.7" fill="#f7fbff" opacity="0.25" style="animation-delay:-7.9s"/>
-    <circle class="s1" cx="39" cy="182" r="1.0" fill="#f7fbff" opacity="0.32" style="animation-delay:-10.0s"/>
-    <circle class="s2" cx="188" cy="19" r="1.5" fill="#f7fbff" opacity="0.32" style="animation-delay:-13.2s"/>
-    <circle class="s0" cx="123" cy="39" r="0.7" fill="#f7fbff" opacity="0.33" style="animation-delay:-7.4s"/>
-    <circle class="s1" cx="71" cy="18" r="1.0" fill="#f7fbff" opacity="0.35" style="animation-delay:-10.2s"/>
-    <circle class="s2" cx="183" cy="28" r="1.5" fill="#f7fbff" opacity="0.27" style="animation-delay:-4.9s"/>
-  </g>
-  <rect x="0.5" y="0.5" width="239" height="195" rx="23.5" fill="none" stroke="#fff" stroke-opacity="0.09"/>
-  <text class="serif" x="26" y="84" font-size="58" fill="#f7fbff">3</text>
-  <text class="sans" x="26" y="122" font-size="12" letter-spacing="1" fill="#c2cee2">MERGED PULL REQUESTS</text>
-  <text class="sans" x="26" y="148" font-size="14" fill="#c2cee2">Zowe Client Java SDK</text>
-  <text class="sans" x="26" y="168" font-size="14" fill="#a3b0c6">v7.0.0, LFX Mentorship</text>
+  <g transform="translate(4 12)"><g class="fl">
+    <g clip-path="url(#pclip)">
+      <rect width="232" height="190" fill="url(#pbg)"/>
+      <rect class="gl" style="animation-delay:-3.0s" width="232" height="190" fill="url(#gtr)"/>
+      <rect class="gl" style="animation-delay:-12.0s" width="232" height="190" fill="url(#gbl)"/>
+    </g>
+    <g clip-path="url(#pclip)"><g mask="url(#ns)"><g class="dr0"><circle class="t0" cx="268" cy="158" r="0.7" fill="#f7fbff" fill-opacity="0.24" style="animation-delay:-1.9s"/><circle class="t0" cx="300" cy="31" r="0.7" fill="#f7fbff" fill-opacity="0.25" style="animation-delay:-2.5s"/><circle cx="92" cy="84" r="0.7" fill="#f7fbff" fill-opacity="0.41"/><circle cx="291" cy="99" r="0.7" fill="#f7fbff" fill-opacity="0.41"/><circle class="t0" cx="216" cy="59" r="0.7" fill="#f7fbff" fill-opacity="0.31" style="animation-delay:-15.6s"/><circle cx="166" cy="76" r="0.7" fill="#f7fbff" fill-opacity="0.35"/><circle cx="116" cy="44" r="0.7" fill="#f7fbff" fill-opacity="0.34"/><circle class="t0" cx="168" cy="185" r="0.7" fill="#f7fbff" fill-opacity="0.35" style="animation-delay:-3.6s"/><circle cx="265" cy="155" r="0.7" fill="#f7fbff" fill-opacity="0.26"/><circle cx="278" cy="0" r="0.7" fill="#f7fbff" fill-opacity="0.33"/><circle cx="412" cy="84" r="0.7" fill="#f7fbff" fill-opacity="0.41"/><circle class="t0" cx="536" cy="59" r="0.7" fill="#f7fbff" fill-opacity="0.31" style="animation-delay:-15.6s"/><circle cx="486" cy="76" r="0.7" fill="#f7fbff" fill-opacity="0.35"/><circle cx="436" cy="44" r="0.7" fill="#f7fbff" fill-opacity="0.34"/><circle class="t0" cx="488" cy="185" r="0.7" fill="#f7fbff" fill-opacity="0.35" style="animation-delay:-3.6s"/></g><g class="dr1"><circle cx="155" cy="104" r="1.05" fill="#f7fbff" fill-opacity="0.46"/><circle class="t1" cx="83" cy="60" r="1.05" fill="#f7fbff" fill-opacity="0.30" style="animation-delay:-2.3s"/><circle cx="132" cy="78" r="1.05" fill="#f7fbff" fill-opacity="0.38"/><circle class="t1" cx="111" cy="38" r="1.05" fill="#f7fbff" fill-opacity="0.52" style="animation-delay:-16.8s"/><circle class="t1" cx="170" cy="13" r="1.05" fill="#f7fbff" fill-opacity="0.33" style="animation-delay:-3.3s"/><circle cx="35" cy="84" r="1.05" fill="#f7fbff" fill-opacity="0.51"/><circle cx="285" cy="153" r="1.05" fill="#f7fbff" fill-opacity="0.31"/><circle class="t1" cx="142" cy="54" r="1.05" fill="#f7fbff" fill-opacity="0.45" style="animation-delay:-2.2s"/><circle cx="304" cy="81" r="1.05" fill="#f7fbff" fill-opacity="0.52"/><circle cx="555" cy="104" r="1.05" fill="#f7fbff" fill-opacity="0.46"/><circle class="t1" cx="483" cy="60" r="1.05" fill="#f7fbff" fill-opacity="0.30" style="animation-delay:-2.3s"/><circle cx="532" cy="78" r="1.05" fill="#f7fbff" fill-opacity="0.38"/><circle class="t1" cx="511" cy="38" r="1.05" fill="#f7fbff" fill-opacity="0.52" style="animation-delay:-16.8s"/><circle class="t1" cx="570" cy="13" r="1.05" fill="#f7fbff" fill-opacity="0.33" style="animation-delay:-3.3s"/><circle cx="435" cy="84" r="1.05" fill="#f7fbff" fill-opacity="0.51"/><circle class="t1" cx="542" cy="54" r="1.05" fill="#f7fbff" fill-opacity="0.45" style="animation-delay:-2.2s"/></g><g class="dr2"><circle class="t2" cx="276" cy="31" r="1.6" fill="#f7fbff" fill-opacity="0.67" style="animation-delay:-4.5s"/></g></g></g>
+    <rect x="0.5" y="0.5" width="231" height="189" rx="23.5" fill="none" stroke="#fff" stroke-opacity="0.09"/>
+    <g class="nm"><text class="serif" x="24" y="80" font-size="56" fill="#f7fbff">3</text></g>
+    <text class="sans" x="24" y="116" font-size="12" letter-spacing="1" fill="#c2cee2">MERGED PULL REQUESTS</text>
+    <text class="sans" x="24" y="141" font-size="14" fill="#c2cee2">Zowe Client Java SDK</text>
+    <text class="sans" x="24" y="161" font-size="14" fill="#a3b0c6">v7.0.0, LFX Mentorship</text>
+  </g></g>
 </svg>

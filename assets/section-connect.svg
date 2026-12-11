@@ -1,27 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="56" viewBox="0 0 560 56" role="img" aria-label="Connect">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="68" viewBox="0 0 560 68" role="img" aria-label="Connect">
   <title>Connect</title>
   <defs>
     <linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070707"/><stop offset="1" stop-color="#000000"/></linearGradient>
     <radialGradient id="gtr" cx="532" cy="0" r="347" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
     <radialGradient id="gbl" cx="28" cy="56" r="280" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.04"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
     <clipPath id="pclip"><rect width="560" height="56" rx="28"/></clipPath>
+    <filter id="mb" filterUnits="userSpaceOnUse" x="-30" y="-30" width="620" height="116"><feGaussianBlur stdDeviation="7"/></filter><mask id="ns" maskUnits="userSpaceOnUse" x="0" y="0" width="560" height="56"><rect width="560" height="56" fill="#fff"/><g filter="url(#mb)"><rect x="12" y="6" width="139.8" height="44" rx="14" fill="#000"/></g></mask>
+    <linearGradient id="sgs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7da7ff" stop-opacity="0"/><stop offset="0.38" stop-color="#7da7ff" stop-opacity="0.06"/><stop offset="0.66" stop-color="#8cf1d5" stop-opacity="0.085"/><stop offset="1" stop-color="#8cf1d5" stop-opacity="0"/></linearGradient>
     <linearGradient id="hl" gradientUnits="userSpaceOnUse" x1="164" y1="0" x2="526" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0.24"/><stop offset="1" stop-color="#fff" stop-opacity="0.03"/></linearGradient>
-    <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
   </defs>
   <style>
+    .serif { font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif; }
     .sans { font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .sheen { animation: slide 10s ease-in-out infinite; }
-    @keyframes slide { 0% { transform: translateX(164px); opacity: 0; } 15% { opacity: 1; } 75% { opacity: 1; } 100% { transform: translateX(436px); opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; } }
+    .t0 { animation: tw 9s ease-in-out infinite; }
+    .t1 { animation: tw 13s ease-in-out infinite; }
+    .t2 { animation: tw 17s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+    .dr0 { animation: dr0 160s linear infinite; }
+    .dr1 { animation: dr1 100s linear infinite; }
+    .dr2 { animation: dr2 70s linear infinite; }
+    @keyframes dr0 { to { transform: translateX(-320px); } }
+    @keyframes dr1 { to { transform: translateX(-400px); } }
+    @keyframes dr2 { to { transform: translateX(-480px); } }
+    .gl { animation: gb 28s ease-in-out infinite; }
+    @keyframes gb { 0%,100% { opacity: .72; } 50% { opacity: 1; } }
+    .sh { opacity: 0; animation: sw 44s ease-in-out infinite; animation-delay: 27s; }
+    @keyframes sw { 0% { transform: translateX(0); opacity: 0; } 1.5% { opacity: 1; } 11% { opacity: 1; } 12.5% { transform: translateX(730px); opacity: 0; } 100% { transform: translateX(730px); opacity: 0; } }
+    .fl { animation: fl 13.0s ease-in-out infinite; animation-delay: -2.0s; }
+    @keyframes fl { 0%,100% { transform: translateY(2px); } 50% { transform: translateY(-3px); } }
+    .pd { animation: pd 8s ease-in-out infinite; animation-delay: -2.0s; }
+    @keyframes pd { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .dr0, .dr1, .dr2, .fl, .nm, .shoot, .sh, .spark, .rd { animation: none; }
+      .shoot, .sh, .spark { opacity: 0; }
+      .t0, .t1, .t2 { animation-duration: 40s; }
+      .neb, .neb2 { animation-name: nebR; }
+      
+    }
+    @keyframes nebR { 0%,100% { opacity: .85; } 50% { opacity: 1; } }
   </style>
-  <g clip-path="url(#pclip)">
-    <rect width="560" height="56" fill="url(#pbg)"/>
-    <rect width="560" height="56" fill="url(#gtr)"/>
-    <rect width="560" height="56" fill="url(#gbl)"/>
-  </g>
-  <rect x="0.5" y="0.5" width="559" height="55" rx="27.5" fill="none" stroke="#fff" stroke-opacity="0.09"/>
-  <circle cx="30" cy="28" r="3.2" fill="#8cf1d5"/>
-  <text class="sans" x="46" y="34" font-size="16" letter-spacing="2.6" fill="#f7fbff">CONNECT</text>
-  <rect x="164" y="27.5" width="362" height="1" fill="url(#hl)"/>
-  <rect class="sheen" x="0" y="27.5" width="90" height="1" fill="url(#sh)" opacity="0"/>
+  <g transform="translate(0 6)"><g class="fl">
+    <g clip-path="url(#pclip)">
+      <rect width="560" height="56" fill="url(#pbg)"/>
+      <rect class="gl" style="animation-delay:-27.5s" width="560" height="56" fill="url(#gtr)"/>
+      <rect class="gl" style="animation-delay:-36.5s" width="560" height="56" fill="url(#gbl)"/>
+    </g>
+    <g clip-path="url(#pclip)"><g mask="url(#ns)"><g class="dr0"></g><g class="dr1"></g><g class="dr2"></g></g></g>
+    <g clip-path="url(#pclip)"><g class="sh"><rect x="-120" y="-12" width="90" height="80" fill="url(#sgs)" transform="skewX(-20)"/></g></g>
+    <rect x="0.5" y="0.5" width="559" height="55" rx="27.5" fill="none" stroke="#fff" stroke-opacity="0.09"/>
+    <circle class="pd" cx="30" cy="28" r="3.2" fill="#8cf1d5"/>
+    <text class="sans" x="46" y="34" font-size="16" letter-spacing="2.6" fill="#f7fbff">CONNECT</text>
+    <rect x="164" y="27.5" width="362" height="1" fill="url(#hl)"/>
+  </g></g>
 </svg>

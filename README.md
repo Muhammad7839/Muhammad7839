@@ -14,10 +14,10 @@
 <p align="center"><em>I build full-stack products with measurable tests, CI-verified deployments, and clear technical ownership.</em></p>
 
 <p align="center">
-  <img src="assets/stat-1.svg" width="196" alt="3 merged pull requests: Zowe Client Java SDK v7.0.0, LFX Mentorship" />
-  <img src="assets/stat-2.svg" width="196" alt="800+ automated tests: FitGPT, AI wardrobe platform" />
-  <img src="assets/stat-3.svg" width="196" alt="1st of 15 teams: 2025 PSEG Long Island Innovation Challenge" />
-  <img src="assets/stat-4.svg" width="196" alt="50+ client cases resolved: Software Support Technician" />
+  <img src="assets/stat-1.svg" width="200" alt="3 merged pull requests: Zowe Client Java SDK v7.0.0, LFX Mentorship" />
+  <img src="assets/stat-2.svg" width="200" alt="800+ automated tests: FitGPT, AI wardrobe platform" />
+  <img src="assets/stat-3.svg" width="200" alt="1st of 15 teams: 2025 PSEG Long Island Innovation Challenge" />
+  <img src="assets/stat-4.svg" width="200" alt="50+ client cases resolved: Software Support Technician" />
 </p>
 
 <p align="center"><img src="assets/section-about.svg" width="560" alt="About" /></p>
