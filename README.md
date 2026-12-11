@@ -23,28 +23,88 @@
 
 Software Engineer building full-stack AI products with measurable tests and CI-verified deployments. I shipped 11 production Java methods in Zowe Client Java SDK v7.0.0 through the Linux Foundation LFX Mentorship, and my SolarShare team placed 1st of 15 at the 2025 PSEG Long Island Innovation Challenge.
 
-- **Software Support Technician** at **BRdata** (Jun 2026–Present), Melville, NY, with 50+ client cases resolved
-- **Linux Foundation LFX Mentorship Graduate** (May–Sep 2026): shipped 11 production Java methods for the **Zowe Client Java SDK v7.0.0** — [PR #514](https://github.com/zowe/zowe-client-java-sdk/pull/514), [#531](https://github.com/zowe/zowe-client-java-sdk/pull/531), [#560](https://github.com/zowe/zowe-client-java-sdk/pull/560)
-- **Co-Founder & Full-Stack Developer**, [SolarShare](https://github.com/Muhammad7839/SolarShare): won the 2025 PSEG Long Island Innovation Challenge · 1st of 15 teams, advanced to the 2026 Hult Prize USA East
-- B.S. Computer Science, **Farmingdale State College** (May 2026, President's List) · Starting **Georgia Tech OMSCS** in Spring 2027
+**Now:** Software Support Technician at BRdata · CodePath Tech Fellow · **Next:** M.S. Computer Science at Georgia Tech, Spring 2027
+
+- **Education:** B.S. Computer Science, minor in Applied Mathematics, **Farmingdale State College** (May 2026, President's List) · M.S. Computer Science, **Georgia Tech OMSCS**, starting Spring 2027
+- **Recognition:** First Prize, 2025 PSEG Long Island Innovation Challenge (November 2025), 1st of 15 teams, advanced to the 2026 Hult Prize USA East
+- **AI credentials:** Anthropic Academy: Claude Code in Action, AI Fluency, Model Context Protocol: Advanced Topics · LaunchCode AI 101, an email-triage automation that cut manual routing from 4.27 minutes to under two, then accepted into the Agentic Engineer track · AI4ALL Ignite certificate (October 2025)
+- **Project delivery:** PMI Fundamentals of Agile Project Management and Fundamentals of Predictive Project Management (June 2026)
+
+<p align="center"><img src="assets/section-experience.svg" width="560" alt="Experience" /></p>
+
+<table>
+  <tbody>
+    <tr>
+      <td valign="top" width="34%"><b>Software Support Technician</b><br />BRdata Software Solutions<br /><sub>Jun 2026 – Present · Melville, NY</sub></td>
+      <td valign="top">Support enterprise grocery retail and wholesale software across 50+ client cases, tracing production issues through SQL and application logs. Automated the daily version backup, cleanup, and installation workflow in PL/B; the script is now the team-wide standard.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>Tech Fellow</b><br />CodePath<br /><sub>Sep 2026 – Present · also Jun – Aug 2025</sub></td>
+      <td valign="top">Mentor 30+ students in weekly Technical Interview Prep: algorithms, data structures, live debugging, and mock interviews. Second appointment, after running 15+ breakout sessions and mock interviews in 2025.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>LFX Mentorship Graduate</b><br />Linux Foundation · Zowe Client Java SDK<br /><sub>May – Sep 2026 · Remote</sub></td>
+      <td valign="top">Selected from a global applicant pool. Merged 3 pull requests into Zowe Client Java SDK 7.0.0, released July 2026 and credited by name in the official release notes, with every change reviewed by a Broadcom mentor.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>Co-Founder &amp; Full-Stack Developer</b><br />SolarShare<br /><sub>Jan 2025 – Jun 2026</sub></td>
+      <td valign="top">Conceived SolarShare on the spot and pitched it in under 4 minutes to win 1st of 15 teams at the 2025 PSEG Long Island Innovation Challenge, then built the FastAPI and Next.js marketplace behind it.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>Java Developer Intern · Flutter Developer Intern</b><br />Shop Online New York<br /><sub>May – Aug 2025 · Remote</sub></td>
+      <td valign="top">Shipped 10+ Java REST APIs in production with the CTO and tech leads, cutting average response time 20%. Shipped a cross-platform Flutter app to iOS and Android with Firebase and BLoC.</td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+  <summary><b>Earlier experience: Codveda · AI4ALL · FinTrack · Farmingdale State College</b></summary>
+  <br />
+<table>
+  <tbody>
+    <tr>
+      <td valign="top" width="34%"><b>Web Developer Intern</b><br />Codveda Technologies<br /><sub>May – Jun 2026 · Remote</sub></td>
+      <td valign="top">Built and deployed six projects across three difficulty levels, including a React stock dashboard, a Node.js, Express, and MongoDB task manager, and JWT authentication with bcrypt and protected routes.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>AI4ALL Ignite Fellow</b><br />AI4ALL<br /><sub>May – Oct 2025 · Remote</sub></td>
+      <td valign="top">Delivered a complete machine learning pipeline from raw data to evaluation, comparing supervised, unsupervised, and time-series models, and presented the results to a technical panel.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>Backend Developer (Contract)</b><br />FinTrack<br /><sub>Jan – Mar 2025 · Remote</sub></td>
+      <td valign="top">Shipped Spring Boot, Spring Security, and JPA services across 6+ entities carrying 200+ daily transactions, and cut merge conflicts 50% with a new branching workflow.</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>Help Desk Technician</b><br />Farmingdale State College<br /><sub>Dec 2022 – Mar 2023 · Part-time</sub></td>
+      <td valign="top">Resolved 100+ hardware and software tickets with a documented resolution for every case, and built a reusable knowledge base in the ticketing system.</td>
+    </tr>
+  </tbody>
+</table>
+</details>
 
 <p align="center"><img src="assets/section-stack.svg" width="560" alt="Tech Stack" /></p>
 
 <table>
-  <thead>
-    <tr>
-      <th align="left">Languages</th>
-      <th align="left">Frameworks &amp; Libraries</th>
-      <th align="left">Data &amp; DevOps</th>
-      <th align="left">AI Models &amp; APIs</th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
-      <td valign="top">Java<br />Python<br />TypeScript<br />Kotlin</td>
-      <td valign="top">FastAPI<br />React<br />Next.js<br />Spring Boot</td>
-      <td valign="top">PostgreSQL<br />Docker</td>
-      <td valign="top">Groq<br />Llama 3.1</td>
+      <td valign="top" width="24%"><b>Languages</b></td>
+      <td valign="top">Java · Python · TypeScript · JavaScript · Kotlin · SQL · Dart</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>Frameworks</b></td>
+      <td valign="top">Spring Boot · Spring Security · JPA / Hibernate · FastAPI · React · Next.js · Node.js · Express.js · Jetpack Compose · JavaFX · Flutter</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>AI &amp; ML</b></td>
+      <td valign="top">Groq API (Llama 3.1) · Model Context Protocol · AI workflow automation · Prophet · ARIMA</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>Data &amp; Cloud</b></td>
+      <td valign="top">PostgreSQL · MySQL · MongoDB · Firebase · Azure · Docker</td>
+    </tr>
+    <tr>
+      <td valign="top"><b>Testing &amp; Delivery</b></td>
+      <td valign="top">JUnit · pytest · Postman · GitHub Actions · Maven · Git · CI/CD · Agile / Scrum · Code reviews</td>
     </tr>
   </tbody>
 </table>
@@ -53,23 +113,23 @@ Software Engineer building full-stack AI products with measurable tests and CI-v
 
 ### [Zowe Client Java SDK](https://github.com/Muhammad7839/zowe-client-java-sdk): Linux Foundation LFX
 
-<sub>Java · Maven · REST APIs · IBM z/OS</sub>
+<sub>Java · Maven · REST APIs · IBM z/OS · May – Sep 2026</sub>
 
-Shipped 11 production Java methods in Zowe Client Java SDK v7.0.0, merged across three pull requests, through the Linux Foundation LFX Mentorship. They extend the z/OSMF Workflow REST API lifecycle in the open-source SDK for enterprise mainframe automation.
+Shipped 11 production Java methods in Zowe Client Java SDK v7.0.0, merged across three pull requests, through the Linux Foundation LFX Mentorship. They complete the z/OSMF Workflow REST API lifecycle in the open-source SDK that enterprise developers use to automate IBM z/OS mainframes. The release shipped in July 2026 and credits me by name in the official release notes.
 
 1. [Archived workflow DELETE and LIST APIs](https://github.com/zowe/zowe-client-java-sdk/pull/514)
 2. [Create and update system variables API](https://github.com/zowe/zowe-client-java-sdk/pull/531)
-3. [Fix WorkflowArchive null request body failure](https://github.com/zowe/zowe-client-java-sdk/pull/560)
+3. [Fix WorkflowArchive null request body failure](https://github.com/zowe/zowe-client-java-sdk/pull/560), a live request-handling bug, validated on IBM z/OS hardware
 
 <p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 ### [AURA Forge](https://github.com/Muhammad7839/AuraForge): Agentic Engineering Paved Road
 
-<sub>Agent workflows · Evaluation · Policy gates · CI · ADRs · Operations</sub>
+<sub>Agent workflows · Evaluation · Policy gates · CI · ADRs · Operations · Aug 2026</sub>
 
-Measured results: evaluation quality up from 44/48 to 48/48, model cost down 19%, model time down 41%.
+Measured results on the capstone evaluation set: evaluation quality up from 44/48 to 48/48, model cost down 19%, model time down 41%.
 
-Built as the final LaunchCode Agentic Engineering capstone by turning FitGPT's AURA workflow into a repeatable engineering paved road: repository-scoped instructions, deterministic evaluation gates, traceable CI evidence, architecture decisions, an operations runbook, stakeholder documentation, and a reproducible submission package.
+Built as the final LaunchCode Agentic Engineering capstone. AI-assisted changes route through risk-tiered policy gates, with human review on high-risk changes and a fail-closed design. It turns FitGPT's AURA workflow into a repeatable engineering paved road: repository-scoped instructions, deterministic evaluation gates, traceable CI evidence, architecture decisions, an operations runbook, stakeholder documentation, and a reproducible submission package.
 
 [Demo](https://youtu.be/WxEXCWC75vs) · [Source code](https://github.com/Muhammad7839/AuraForge)
 
@@ -77,9 +137,9 @@ Built as the final LaunchCode Agentic Engineering capstone by turning FitGPT's A
 
 ### [FitGPT](https://github.com/Muhammad7839/FitGPT): AI Wardrobe Assistant
 
-<sub>FastAPI · React · PostgreSQL · Kotlin · Groq API · GitHub Actions</sub>
+<sub>FastAPI · React · PostgreSQL · Kotlin · Groq API · OpenWeather API · GitHub Actions · Feb – May 2026</sub>
 
-Led backend development of a cross-platform AI wardrobe platform backed by 800+ automated tests and automated CI. Delivered 12+ features across three Agile sprints, including JWT authentication, Google OAuth, live weather, wardrobe management, and personalized outfit recommendations.
+Owned the FastAPI and PostgreSQL backend of an LLM wardrobe product on Groq and Llama 3.1, backed by 800+ automated tests across the product, all running in GitHub Actions CI. Shipped 12+ features across three Agile sprints, including JWT authentication, Google OAuth, weather-driven outfit planning, and trip planning, with tests covering seasonal rotation, duplicate detection, and trip packing.
 
 Relaunching soon · [Source code](https://github.com/Muhammad7839/FitGPT)
 
@@ -87,24 +147,44 @@ Relaunching soon · [Source code](https://github.com/Muhammad7839/FitGPT)
 
 ### [SolarShare](https://github.com/Muhammad7839/SolarShare): Solar Energy Marketplace
 
-<sub>FastAPI · Next.js · TypeScript · Role-based access · Financial modeling</sub>
+<sub>FastAPI · Next.js · TypeScript · Python · Role-based access · Financial modeling · Jan 2025 – Jun 2026</sub>
 
-Won first place at the 2025 PSEG Long Island Innovation Challenge (1st of 15 teams) and advanced to the 2026 Hult Prize USA East. Co-founded and built a solar energy marketplace with payment rails, three user roles, a four-stage billing lifecycle, and auditable 12-month savings projections across New York utility regions.
+Won first place at the 2025 PSEG Long Island Innovation Challenge (1st of 15 teams) and advanced to the 2026 Hult Prize USA East. Co-founded and built a solar energy marketplace with payment rails, three user roles, and a four-stage billing lifecycle for consumer-to-solar-farm energy transactions. Modeled 12-month seasonal savings with rollover logic and a live utility-rate refresh across 3+ New York utility regions, so every projection stays auditable.
 
 [Source code](https://github.com/Muhammad7839/SolarShare)
 
 <p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 <details>
-  <summary><b>More work: StockVision · CodeSensei · FinTrack</b></summary>
+  <summary><b>More work: StockVision · FinTrack · Planora · CodeSensei · CS Survival Quiz · Formula24 · TuneTrail</b></summary>
 
 ### [StockVision](https://github.com/Muhammad7839/MarketForecastAI): AI Stock Forecasting
 
-<sub>Python · Prophet · ARIMA · Time series · React</sub>
+<sub>Python · Prophet · ARIMA · Time series · React · AI4ALL Ignite certified · Jun – Aug 2025</sub>
 
-Compared Prophet and ARIMA forecasts of AMZN and COST using MAE and RMSE on more than three years of market data, built through AI4ALL Ignite. Documented model behavior and presented the results through visualizations.
+Built Prophet and ARIMA forecasts on 3+ years of Kaggle market data, improving short-term prediction accuracy by 15% over baseline, and compared models on AMZN and COST using MAE and RMSE. Presented the React results dashboard to 50+ mentors, and it drew 100+ demo users at the program showcase.
 
 [Source code and results](https://github.com/Muhammad7839/MarketForecastAI)
+
+<p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
+
+### [FinTrack](https://github.com/Muhammad7839/FinTrack): Personal Finance Platform
+
+<sub>Java · Spring Boot · Spring Security · JPA · JavaFX · MySQL · Azure</sub>
+
+Led backend development for a team finance application: Spring Boot services for authentication, budgets, transactions, and savings goals across 6+ entities, carrying 200+ daily transactions, integrated with a JavaFX client and an Azure-hosted MySQL database. Every endpoint was validated with Postman.
+
+[Source code](https://github.com/Muhammad7839/FinTrack) · [Video demo](https://youtu.be/d7Ji9XbgX3I)
+
+<p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
+
+### [Planora](https://github.com/Muhammad7839/Planora): Academic Task Manager
+
+<sub>Java · JavaFX · Firebase Firestore</sub>
+
+Shipped a full-stack academic task manager with complete CRUD, validation, status tracking, progress views, and a login flow, on a layered UI, service, and repository architecture.
+
+[Source code](https://github.com/Muhammad7839/Planora) · [Video demo](https://youtu.be/lPuLvdT11YU)
 
 <p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
@@ -118,19 +198,20 @@ Built an Android learning companion that explains common Kotlin structure and sy
 
 <p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
-### [FinTrack](https://github.com/Muhammad7839/FinTrack): Personal Finance Platform
+### [CS Survival Quiz](https://github.com/Muhammad7839/CSSurvivalQuiz) · [Formula24](https://github.com/Muhammad7839/Formula24) · [TuneTrail](https://github.com/Muhammad7839/TuneTrail)
 
-<sub>Java · Spring Boot · JavaFX · MySQL · Azure</sub>
+<sub>Kotlin · Jetpack Compose · JavaFX</sub>
 
-Led backend development for a team finance application: Spring Boot services for authentication, budgets, transactions, and savings goals, integrated with a JavaFX client and an Azure-hosted MySQL database.
-
-[Source code](https://github.com/Muhammad7839/FinTrack) · [Video demo](https://youtu.be/d7Ji9XbgX3I)
+**CS Survival Quiz** (Kotlin, Jetpack Compose): timed quiz app with login, streak tracking, and persistent score history. [Video demo](https://youtu.be/TmylB9y1O68)<br />
+**Formula24** (JavaFX): card game where players build expressions that reach exactly 24, with an AI hint system that guides without giving the answer away. [Video demo](https://www.youtube.com/watch?v=KOG_xwrZXik)<br />
+**TuneTrail** (Kotlin, Jetpack Compose): maze-based coding game for children with drag-and-drop commands, a step-by-step execution engine, and parent progress reports.
 
 </details>
 
 <p align="center"><img src="assets/section-connect.svg" width="560" alt="Connect" /></p>
 
 - Website: [imranabdullah.me](https://imranabdullah.me)
+- Resume: [imranabdullah.me/resume.html](https://imranabdullah.me/resume.html)
 - LinkedIn: [linkedin.com/in/muhammadimran-swe](https://www.linkedin.com/in/muhammadimran-swe/)
 - Email: [imranabdullah926@gmail.com](mailto:imranabdullah926@gmail.com)
 
