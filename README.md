@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://imranabdullah.me"><img src="assets/btn-site.svg" height="46" alt="imranabdullah.me" /></a>
-  <a href="https://muhammad7839.github.io/portfolio"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/muhammadimran-swe/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
   <a href="mailto:imranabdullah926@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email" /></a>
 </p>
@@ -35,15 +34,17 @@ Software Engineer building full-stack AI products with measurable tests and CI-v
   <thead>
     <tr>
       <th align="left">Languages</th>
-      <th align="left">Frameworks &amp; Full-Stack</th>
-      <th align="left">AI &amp; Data</th>
+      <th align="left">Frameworks &amp; Libraries</th>
+      <th align="left">Data &amp; DevOps</th>
+      <th align="left">AI Models &amp; APIs</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td valign="top">Java<br />Python<br />TypeScript<br />Kotlin</td>
       <td valign="top">FastAPI<br />React<br />Next.js<br />Spring Boot</td>
-      <td valign="top">Groq<br />Llama 3.1<br />PostgreSQL<br />Docker</td>
+      <td valign="top">PostgreSQL<br />Docker</td>
+      <td valign="top">Groq<br />Llama 3.1</td>
     </tr>
   </tbody>
 </table>
@@ -60,7 +61,7 @@ Shipped 11 production Java methods in Zowe Client Java SDK v7.0.0, merged across
 2. [Create and update system variables API](https://github.com/zowe/zowe-client-java-sdk/pull/531)
 3. [Fix WorkflowArchive null request body failure](https://github.com/zowe/zowe-client-java-sdk/pull/560)
 
-<p align="center"><img src="assets/rule.svg" width="800" alt="" /></p>
+<p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 ### [AURA Forge](https://github.com/Muhammad7839/AuraForge): Agentic Engineering Paved Road
 
@@ -72,7 +73,7 @@ Built as the final LaunchCode Agentic Engineering capstone by turning FitGPT's A
 
 [Demo](https://youtu.be/WxEXCWC75vs) · [Source code](https://github.com/Muhammad7839/AuraForge)
 
-<p align="center"><img src="assets/rule.svg" width="800" alt="" /></p>
+<p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 ### [FitGPT](https://github.com/Muhammad7839/FitGPT): AI Wardrobe Assistant
 
@@ -82,7 +83,7 @@ Led backend development of a cross-platform AI wardrobe platform backed by 800+ 
 
 Relaunching soon · [Source code](https://github.com/Muhammad7839/FitGPT)
 
-<p align="center"><img src="assets/rule.svg" width="800" alt="" /></p>
+<p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 ### [SolarShare](https://github.com/Muhammad7839/SolarShare): Solar Energy Marketplace
 
@@ -92,7 +93,7 @@ Won first place at the 2025 PSEG Long Island Innovation Challenge (1st of 15 tea
 
 [Source code](https://github.com/Muhammad7839/SolarShare)
 
-<p align="center"><img src="assets/rule.svg" width="800" alt="" /></p>
+<p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 <details>
   <summary><b>More work: StockVision · CodeSensei · FinTrack</b></summary>
@@ -105,7 +106,7 @@ Compared Prophet and ARIMA forecasts of AMZN and COST using MAE and RMSE on more
 
 [Source code and results](https://github.com/Muhammad7839/MarketForecastAI)
 
-<p align="center"><img src="assets/rule.svg" width="800" alt="" /></p>
+<p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 ### [CodeSensei](https://github.com/Muhammad7839/CodeSensei): Kotlin Learning Companion
 
@@ -115,7 +116,7 @@ Built an Android learning companion that explains common Kotlin structure and sy
 
 [Source code](https://github.com/Muhammad7839/CodeSensei) · [Video demo](https://youtu.be/Di1P4Hz05n4)
 
-<p align="center"><img src="assets/rule.svg" width="800" alt="" /></p>
+<p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 ### [FinTrack](https://github.com/Muhammad7839/FinTrack): Personal Finance Platform
 
@@ -130,7 +131,6 @@ Led backend development for a team finance application: Spring Boot services for
 <p align="center"><img src="assets/section-connect.svg" width="560" alt="Connect" /></p>
 
 - Website: [imranabdullah.me](https://imranabdullah.me)
-- Portfolio: [muhammad7839.github.io/portfolio](https://muhammad7839.github.io/portfolio)
 - LinkedIn: [linkedin.com/in/muhammadimran-swe](https://www.linkedin.com/in/muhammadimran-swe/)
 - Email: [imranabdullah926@gmail.com](mailto:imranabdullah926@gmail.com)
 
