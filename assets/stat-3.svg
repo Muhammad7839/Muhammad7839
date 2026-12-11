@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="196" viewBox="0 0 240 196" role="img" aria-label="1st of 15 teams: 2025 PSEG Long Island, Innovation Challenge">
+  <title>1st of 15 teams: 2025 PSEG Long Island, Innovation Challenge</title>
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070707"/><stop offset="1" stop-color="#000000"/></linearGradient>
+    <radialGradient id="gtr" cx="228" cy="0" r="149" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gbl" cx="12" cy="196" r="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.045"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <clipPath id="pclip"><rect width="240" height="196" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .s0 { animation: tw 9s ease-in-out infinite; }
+    .s1 { animation: tw 13s ease-in-out infinite; }
+    .s2 { animation: tw 17s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .25; } 50% { opacity: .9; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; } }
+  </style>
+  <g clip-path="url(#pclip)">
+    <rect width="240" height="196" fill="url(#pbg)"/>
+    <rect width="240" height="196" fill="url(#gtr)"/>
+    <rect width="240" height="196" fill="url(#gbl)"/>
+  </g>
+  <g clip-path="url(#pclip)">
+    <circle class="s0" cx="94" cy="30" r="0.7" fill="#f7fbff" opacity="0.3" style="animation-delay:-6.9s"/>
+    <circle class="s1" cx="94" cy="22" r="1.0" fill="#f7fbff" opacity="0.21" style="animation-delay:-13.2s"/>
+    <circle class="s2" cx="158" cy="30" r="1.5" fill="#f7fbff" opacity="0.32" style="animation-delay:-11.0s"/>
+    <circle class="s0" cx="180" cy="22" r="0.7" fill="#f7fbff" opacity="0.32" style="animation-delay:-5.2s"/>
+    <circle class="s1" cx="166" cy="21" r="1.0" fill="#f7fbff" opacity="0.39" style="animation-delay:-8.4s"/>
+    <circle class="s2" cx="32" cy="35" r="1.5" fill="#f7fbff" opacity="0.22" style="animation-delay:-9.3s"/>
+    <circle class="s0" cx="108" cy="20" r="0.7" fill="#f7fbff" opacity="0.2" style="animation-delay:-12.6s"/>
+    <circle class="s1" cx="221" cy="35" r="1.0" fill="#f7fbff" opacity="0.35" style="animation-delay:-13.8s"/>
+    <circle class="s2" cx="165" cy="30" r="1.5" fill="#f7fbff" opacity="0.24" style="animation-delay:-13.1s"/>
+  </g>
+  <rect x="0.5" y="0.5" width="239" height="195" rx="23.5" fill="none" stroke="#fff" stroke-opacity="0.09"/>
+  <text class="serif" x="26" y="84" font-size="58" fill="#f7fbff">1st</text>
+  <text class="sans" x="26" y="122" font-size="12" letter-spacing="1" fill="#c2cee2">OF 15 TEAMS</text>
+  <text class="sans" x="26" y="148" font-size="14" fill="#c2cee2">2025 PSEG Long Island</text>
+  <text class="sans" x="26" y="168" font-size="14" fill="#a3b0c6">Innovation Challenge</text>
+</svg>

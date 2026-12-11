@@ -1,26 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64" viewBox="0 0 800 64" role="img" aria-label="Tech Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="56" viewBox="0 0 560 56" role="img" aria-label="Tech Stack">
   <title>Tech Stack</title>
   <defs>
-    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="258" y1="0" x2="756" y2="0">
-      <stop offset="0" stop-color="#B8975A" stop-opacity="0.55"/><stop offset="1" stop-color="#B8975A" stop-opacity="0.08"/>
-    </linearGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#EDE6D8" stop-opacity="0"/><stop offset="0.5" stop-color="#EDE6D8" stop-opacity="0.85"/><stop offset="1" stop-color="#EDE6D8" stop-opacity="0"/>
-    </linearGradient>
+    <linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070707"/><stop offset="1" stop-color="#000000"/></linearGradient>
+    <radialGradient id="gtr" cx="532" cy="0" r="347" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gbl" cx="28" cy="56" r="280" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.04"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <clipPath id="pclip"><rect width="560" height="56" rx="28"/></clipPath>
+    <linearGradient id="hl" gradientUnits="userSpaceOnUse" x1="204" y1="0" x2="526" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0.24"/><stop offset="1" stop-color="#fff" stop-opacity="0.03"/></linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
   </defs>
   <style>
-    .serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }
-    .sheen { animation: slide 9s ease-in-out infinite; }
-    @keyframes slide { 0% { transform: translateX(258px); opacity: 0; } 12% { opacity: 1; } 70% { opacity: 1; } 100% { transform: translateX(646px); opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .sheen { animation: none; opacity: 0; } }
+    .sans { font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .sheen { animation: slide 10s ease-in-out infinite; }
+    @keyframes slide { 0% { transform: translateX(204px); opacity: 0; } 15% { opacity: 1; } 75% { opacity: 1; } 100% { transform: translateX(436px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; } }
   </style>
-  <rect width="800" height="64" fill="#090B0F"/>
-  <rect x="0.5" y="0.5" width="799" height="63" fill="none" stroke="#B8975A" stroke-opacity="0.18"/>
-  <g class="serif">
-    <text x="34" y="41" font-size="26" font-style="italic" fill="#B8975A">II</text>
-    <text x="80" y="38" font-size="16" letter-spacing="5" fill="#EDE6D8">TECH STACK</text>
+  <g clip-path="url(#pclip)">
+    <rect width="560" height="56" fill="url(#pbg)"/>
+    <rect width="560" height="56" fill="url(#gtr)"/>
+    <rect width="560" height="56" fill="url(#gbl)"/>
   </g>
-  <line x1="258" y1="33" x2="756" y2="33" stroke="url(#base)" stroke-width="1"/>
-  <line class="sheen" x1="0" y1="33" x2="110" y2="33" stroke="url(#sheen)" stroke-width="1.2" opacity="0"/>
-  <path d="M764,33L770,27L776,33L770,39Z" fill="none" stroke="#B8975A" stroke-opacity="0.8"/>
+  <rect x="0.5" y="0.5" width="559" height="55" rx="27.5" fill="none" stroke="#fff" stroke-opacity="0.09"/>
+  <circle cx="30" cy="28" r="3.2" fill="#8cf1d5"/>
+  <text class="sans" x="46" y="34" font-size="16" letter-spacing="2.6" fill="#f7fbff">TECH STACK</text>
+  <rect x="204" y="27.5" width="322" height="1" fill="url(#hl)"/>
+  <rect class="sheen" x="0" y="27.5" width="90" height="1" fill="url(#sh)" opacity="0"/>
 </svg>

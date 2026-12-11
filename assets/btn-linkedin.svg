@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="46" viewBox="0 0 150 46" role="img" aria-label="Linkedin">
-  <title>Linkedin</title>
-  <style>.serif { font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif; }</style>
-  <rect width="150" height="46" fill="#090B0F"/>
-  <rect x="0.5" y="0.5" width="149" height="45" fill="none" stroke="#B8975A" stroke-opacity="0.4"/>
-  <rect x="5.5" y="5.5" width="139" height="35" fill="none" stroke="#B8975A" stroke-opacity="0.14"/>
-  <text class="serif" x="75.0" y="28" text-anchor="middle" font-size="12.5" letter-spacing="2.8" fill="#EDE6D8">LINKEDIN</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="46" viewBox="0 0 150 46" role="img" aria-label="LINKEDIN">
+  <title>LINKEDIN</title>
+  <defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111216"/><stop offset="1" stop-color="#0c0d10"/></linearGradient></defs>
+  <style>.sans { font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }</style>
+  <rect x="0.5" y="0.5" width="149" height="45" rx="22.5" fill="url(#b)" stroke="#fff" stroke-opacity="0.14"/>
+  
+  <text class="sans" x="75.0" y="28" text-anchor="middle" font-size="13" letter-spacing="1.8" fill="#f7fbff">LINKEDIN</text>
 </svg>
