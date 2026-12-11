@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://imranabdullah.me"><img src="assets/banner.svg" width="800" alt="Muhammad Imran. Software Engineer and Full-Stack AI Engineer. Welcome to my universe." /></a>
+  <a href="https://imranabdullah.me"><img src="assets/banner.svg" width="800" alt="Muhammad Imran. Software Engineer · Full-Stack AI Engineer. Shipped 11 production Java methods in Zowe Client Java SDK v7.0.0 through the Linux Foundation LFX Mentorship." /></a>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <a href="mailto:imranabdullah926@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email" /></a>
 </p>
 
-<p align="center"><b>Software Engineer · Full-Stack AI Engineer</b><br />Shipped 11 production Java methods in Zowe Client Java SDK v7.0.0<br />through the Linux Foundation LFX Mentorship<br />Java · Python · TypeScript · Kotlin · FastAPI · React · Next.js · Spring Boot · PostgreSQL · Docker</p>
+<p align="center">Java · Python · TypeScript · Kotlin · FastAPI · React · Next.js · Spring Boot · PostgreSQL · Docker</p>
 
 <p align="center"><em>Open to Full Stack AI Engineer opportunities.</em></p>
 
