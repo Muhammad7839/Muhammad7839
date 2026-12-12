@@ -23,7 +23,7 @@
 
 Software Engineer building full-stack AI products with measurable tests and CI-verified deployments. I shipped 11 production Java methods in Zowe Client Java SDK v7.0.0 through the Linux Foundation LFX Mentorship, and my SolarShare team placed 1st of 15 at the 2025 PSEG Long Island Innovation Challenge.
 
-**Now:** Software Support Technician at BRdata · CodePath Tech Fellow · **Next:** M.S. Computer Science at Georgia Tech, Spring 2027
+**Now:** Software Support Technician at BRdata · **Next:** M.S. Computer Science at Georgia Tech, Spring 2027
 
 - **Education:** B.S. Computer Science, minor in Applied Mathematics, **Farmingdale State College** (May 2026, President's List) · M.S. Computer Science, **Georgia Tech OMSCS**, AI specialization, starting Spring 2027 · AI 101 and Agentic Engineering, **LaunchCode** (May – Sep 2026) · Web Development 101, **CodePath** (Jan – May 2025)
 - **Recognition:** First Prize, 2025 PSEG Long Island Innovation Challenge (November 2025), 1st of 15 teams · 2026 Hult Prize USA East Regional Competitor, Hult Prize, after SolarShare advanced to the 2026 Hult Prize USA East regional
@@ -42,7 +42,7 @@ Software Engineer building full-stack AI products with measurable tests and CI-v
       <td valign="top">Support enterprise grocery retail and wholesale software across 50+ client cases, tracing production issues through SQL and application logs. Automated the daily version backup, cleanup, and installation workflow in PL/B; the script is now the team-wide standard.</td>
     </tr>
     <tr>
-      <td valign="top"><b>Tech Fellow</b><br />CodePath<br /><sub>Jun – Aug 2025 · Sep 2026 – Present</sub></td>
+      <td valign="top"><b>Tech Fellow</b><br />CodePath<br /><sub>Jun – Aug 2025 · Sep – Nov 2026</sub></td>
       <td valign="top">Mentored 30+ students in weekly Technical Interview Prep: algorithms, data structures, live debugging, and mock interviews. Second appointment, after running 15+ breakout sessions and mock interviews in 2025.</td>
     </tr>
     <tr>
@@ -207,7 +207,7 @@ Built an Android learning companion that explains common Kotlin structure and sy
 
 **CS Survival Quiz** (Kotlin, Jetpack Compose): timed quiz app with login, streak tracking, and persistent score history. [Video demo](https://youtu.be/TmylB9y1O68)<br />
 **Formula24** (JavaFX): card game where players build expressions that reach exactly 24, with an AI hint system that guides without giving the answer away. [Video demo](https://www.youtube.com/watch?v=KOG_xwrZXik)<br />
-**TuneTrail** (Kotlin, Jetpack Compose): maze-based coding game for children with drag-and-drop commands, a step-by-step execution engine, and parent progress reports.
+**TuneTrail** (Kotlin, MVVM): Android music app that fetches real-time music data from the Spotify API, with 30+ songs, playback, search, and favorites, built with MediaPlayer, Room database, Glide, and Retrofit.
 
 <p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
