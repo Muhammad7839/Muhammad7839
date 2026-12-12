@@ -165,7 +165,7 @@ Won first place at the 2025 PSEG Long Island Innovation Challenge (1st of 15 tea
 
 <sub>Python · Prophet · ARIMA · Time series · React · AI4ALL Ignite certified · Jun – Aug 2025</sub>
 
-Built Prophet and ARIMA forecasts on 3+ years of Kaggle market data, improving short-term prediction accuracy by 15% over baseline, and compared models on AMZN and COST using MAE and RMSE. Presented the React results dashboard to 50+ mentors, and it drew 100+ demo users at the program showcase.
+Built Prophet and ARIMA forecasts on 3+ years of Kaggle market data, improving short-term prediction accuracy by 15% over baseline, and compared models on AMZN and COST using MAE and RMSE. Presented the React results dashboard to 50+ mentors, and it drew 100+ views.
 
 [Source code and results](https://github.com/Muhammad7839/MarketForecastAI)
 
