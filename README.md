@@ -40,7 +40,7 @@ Software Engineer building full-stack AI products with measurable tests and CI-v
     </tr>
     <tr>
       <td valign="top"><b>Tech Fellow</b><br />CodePath<br /><sub>Jun – Aug 2025 · Sep – Nov 2026</sub></td>
-      <td valign="top">Mentor 30+ students in weekly Technical Interview Prep: algorithms, data structures, live debugging, and mock interviews. Second appointment, after running 15+ breakout sessions and mock interviews in 2025.</td>
+      <td valign="top">Mentored 30+ students in weekly Technical Interview Prep: algorithms, data structures, live debugging, and mock interviews. Second appointment, after running 15+ breakout sessions and mock interviews in 2025.</td>
     </tr>
     <tr>
       <td valign="top"><b>LFX Mentorship Graduate</b><br />Linux Foundation · Zowe Client Java SDK<br /><sub>May – Sep 2026 · Remote</sub></td>
