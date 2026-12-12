@@ -2,7 +2,7 @@
 
 The one living state file for this profile. Read it before touching the README, assets, pins, or repo descriptions. Update Part A in place and add a Part B entry at the top after every session.
 
-Last updated: 2026-12-12 · main at `868607e`
+Last updated: 2026-12-12 · main at `88e062a`
 
 ---
 
@@ -107,7 +107,7 @@ Muhammad reviews and merges the cleanup PR on branch `claude/remove-legacy-files
 - `assets/`: `banner.svg`, `btn-site.svg`, `btn-linkedin.svg`, `btn-email.svg`, `stat-1.svg` to `stat-4.svg`, `section-about.svg`, `section-experience.svg`, `section-stack.svg`, `section-work.svg`, `section-connect.svg`, `rule.svg` (14, all in use).
 - `STATUS.md`: this file.
 
-### 12. Verification state (as of `868607e`)
+### 12. Verification state (as of `88e062a`)
 
 - Rendered README for `main` (GitHub API, HTML): 22 `<img>` tags; "Spotify" 0, "GPA" 0, "universe" 0; "Sep 2026 – Present" 0; Tech Fellow reads Jun – Aug 2025 · Sep – Nov 2026.
 - All 14 SVGs returned 200 from raw `main` and matched the committed files (checked after #2; `assets/` unchanged since `053dc30`).
