@@ -124,6 +124,8 @@ Shipped 11 production Java methods in Zowe Client Java SDK v7.0.0, merged across
 2. [Create and update system variables API](https://github.com/zowe/zowe-client-java-sdk/pull/531)
 3. [Fix WorkflowArchive null request body failure](https://github.com/zowe/zowe-client-java-sdk/pull/560), a live request-handling bug, validated on IBM z/OS hardware
 
+[Watch the Mentee Spotlight](https://youtu.be/zAGbLCXTxY0)
+
 <p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
 ### [AURA Forge](https://github.com/Muhammad7839/AuraForge): Agentic Engineering Paved Road
