@@ -10,7 +10,7 @@
 
 <p align="center">Java · Python · TypeScript · Kotlin · FastAPI · React · Next.js · Spring Boot · PostgreSQL · Docker</p>
 
-<p align="center"><em>Open to Full Stack AI Engineer opportunities.</em></p>
+<p align="center"><em>Open to Full-Stack AI Engineer opportunities.</em></p>
 
 <p align="center">
   <img src="assets/stat-1.svg" width="200" alt="3 merged pull requests: Zowe Client Java SDK v7.0.0, LFX Mentorship" />
@@ -21,7 +21,7 @@
 
 <p align="center"><img src="assets/section-about.svg" width="560" alt="About" /></p>
 
-Software Engineer building full-stack AI products with measurable tests and CI-verified deployments. I shipped 11 production Java methods in Zowe Client Java SDK v7.0.0 through the Linux Foundation LFX Mentorship, and my SolarShare team placed 1st of 15 at the 2025 PSEG Long Island Innovation Challenge.
+Software Engineer and Full-Stack AI Engineer who ships production work end to end: React and Next.js frontends, FastAPI and Spring Boot backends, REST APIs, PostgreSQL databases, and the automated tests behind them. I shipped 11 production Java methods in Zowe Client Java SDK v7.0.0 through the Linux Foundation LFX Mentorship, owned the backend of FitGPT, an AI product backed by 800+ automated tests, and my SolarShare team took 1st of 15 at the 2025 PSEG Long Island Innovation Challenge.
 
 **Now:** Software Support Technician at BRdata · **Next:** M.S. Computer Science at Georgia Tech, Spring 2027
 
@@ -39,7 +39,7 @@ Software Engineer building full-stack AI products with measurable tests and CI-v
   <tbody>
     <tr>
       <td valign="top" width="34%"><b>Software Support Technician</b><br />BRdata Software Solutions<br /><sub>Jun 2026 – Present · Melville, NY</sub></td>
-      <td valign="top">Support enterprise grocery retail and wholesale software across 50+ client cases, tracing production issues through SQL and application logs. Automated the daily version backup, cleanup, and installation workflow in PL/B; the script is now the team-wide standard.</td>
+      <td valign="top">Resolved 50+ client cases on enterprise grocery retail and wholesale software, tracing production issues through SQL and application logs. Automated the daily version backup, cleanup, and installation workflow in PL/B, and the script is now the team-wide standard.</td>
     </tr>
     <tr>
       <td valign="top"><b>Tech Fellow</b><br />CodePath<br /><sub>Jun – Aug 2025 · Sep – Nov 2026</sub></td>
@@ -47,15 +47,15 @@ Software Engineer building full-stack AI products with measurable tests and CI-v
     </tr>
     <tr>
       <td valign="top"><b>LFX Mentorship Graduate</b><br />Linux Foundation · Zowe Client Java SDK<br /><sub>May – Sep 2026 · Remote</sub></td>
-      <td valign="top">Selected from a global applicant pool. Merged 3 pull requests into Zowe Client Java SDK 7.0.0, released July 2026 and credited by name in the official release notes, with every change reviewed by a Broadcom mentor.</td>
+      <td valign="top">Shipped 11 production Java methods across 3 merged pull requests in Zowe Client Java SDK 7.0.0, released July 2026 and credited by name in the official release notes. Selected from a global applicant pool, with every change reviewed by a Broadcom mentor.</td>
     </tr>
     <tr>
       <td valign="top"><b>Co-Founder &amp; Full-Stack Developer</b><br />SolarShare<br /><sub>Jan 2025 – Jun 2026</sub></td>
-      <td valign="top">Conceived SolarShare on the spot and pitched it in under 4 minutes to win 1st of 15 teams at the 2025 PSEG Long Island Innovation Challenge, then built the FastAPI and Next.js marketplace behind it.</td>
+      <td valign="top">Won 1st of 15 teams at the 2025 PSEG Long Island Innovation Challenge with an idea conceived on the spot and pitched in under 4 minutes, then built the FastAPI and Next.js marketplace behind it.</td>
     </tr>
     <tr>
       <td valign="top"><b>Java Developer Intern · Flutter Developer Intern</b><br />Shop Online New York<br /><sub>May – Aug 2025 · Remote</sub></td>
-      <td valign="top">Shipped 10+ Java REST APIs in production with the CTO and tech leads, cutting average response time 20%. Shipped a cross-platform Flutter app to iOS and Android with Firebase and BLoC.</td>
+      <td valign="top">Cut average API response time 20% while shipping 10+ Java REST APIs to production with the CTO and tech leads. Shipped a cross-platform Flutter app to iOS and Android with Firebase and BLoC.</td>
     </tr>
   </tbody>
 </table>
@@ -142,7 +142,7 @@ Built as the final LaunchCode Agentic Engineering capstone. AI-assisted changes 
 
 <sub>FastAPI · React · PostgreSQL · Kotlin · Groq API · OpenWeather API · GitHub Actions · Feb – May 2026</sub>
 
-Owned the FastAPI and PostgreSQL backend of an LLM wardrobe product on Groq and Llama 3.1, backed by 800+ automated tests across the product, all running in GitHub Actions CI. Shipped 12+ features across three Agile sprints, including JWT authentication, Google OAuth, weather-driven outfit planning, and trip planning, with tests covering seasonal rotation, duplicate detection, and trip packing.
+Owned the FastAPI and PostgreSQL backend of an LLM wardrobe product on Groq and Llama 3.1 and built its Android client solo in Kotlin, with 800+ automated tests across the product running in GitHub Actions CI. Shipped 12+ features across three Agile sprints, including JWT authentication, Google OAuth, weather-driven outfit planning, and trip planning, with tests covering seasonal rotation, duplicate detection, and trip packing.
 
 Relaunching soon · [Source code](https://github.com/Muhammad7839/FitGPT)
 
@@ -224,4 +224,4 @@ A simple event website created during a web development course, with a homepage,
 - LinkedIn: [linkedin.com/in/muhammadimran-swe](https://www.linkedin.com/in/muhammadimran-swe/)
 - Email: [imranabdullah926@gmail.com](mailto:imranabdullah926@gmail.com)
 
-<p align="center"><em>Open to Full Stack AI Engineer opportunities.</em></p>
+<p align="center"><em>Open to Full-Stack AI Engineer opportunities.</em></p>
