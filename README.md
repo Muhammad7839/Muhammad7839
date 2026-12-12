@@ -23,7 +23,7 @@
 
 Software Engineer building full-stack AI products with measurable tests and CI-verified deployments. I shipped 11 production Java methods in Zowe Client Java SDK v7.0.0 through the Linux Foundation LFX Mentorship, and my SolarShare team placed 1st of 15 at the 2025 PSEG Long Island Innovation Challenge.
 
-**Now:** Software Support Technician at BRdata · CodePath Tech Fellow · **Next:** M.S. Computer Science at Georgia Tech, Spring 2027
+**Now:** Software Support Technician at BRdata · **Next:** M.S. Computer Science at Georgia Tech, Spring 2027
 
 - **Education:** B.S. Computer Science, minor in Applied Mathematics, **Farmingdale State College** (May 2026, President's List) · M.S. Computer Science, **Georgia Tech OMSCS**, starting Spring 2027
 - **Recognition:** First Prize, 2025 PSEG Long Island Innovation Challenge (November 2025), 1st of 15 teams, advanced to the 2026 Hult Prize USA East
@@ -39,7 +39,7 @@ Software Engineer building full-stack AI products with measurable tests and CI-v
       <td valign="top">Support enterprise grocery retail and wholesale software across 50+ client cases, tracing production issues through SQL and application logs. Automated the daily version backup, cleanup, and installation workflow in PL/B; the script is now the team-wide standard.</td>
     </tr>
     <tr>
-      <td valign="top"><b>Tech Fellow</b><br />CodePath<br /><sub>Sep 2026 – Present · also Jun – Aug 2025</sub></td>
+      <td valign="top"><b>Tech Fellow</b><br />CodePath<br /><sub>Jun – Aug 2025 · Sep – Nov 2026</sub></td>
       <td valign="top">Mentor 30+ students in weekly Technical Interview Prep: algorithms, data structures, live debugging, and mock interviews. Second appointment, after running 15+ breakout sessions and mock interviews in 2025.</td>
     </tr>
     <tr>
