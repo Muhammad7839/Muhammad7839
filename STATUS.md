@@ -2,7 +2,7 @@
 
 The one living state file for this profile. Read it before touching the README, assets, pins, or repo descriptions. Update Part A in place and add a Part B entry at the top after every session.
 
-Last updated: 2026-12-12 · main at `868607e`
+Last updated: 2026-12-12 · main at `88e062a`
 
 ---
 
@@ -32,14 +32,14 @@ Repo descriptions: set by Muhammad in the GitHub UI on 2026-12-12 (exact text in
 
 ### 3. In progress / not done
 
-- This STATUS.md PR: open, unmerged, waiting for Muhammad.
+- The STATUS.md PR (#8) is merged into `main` as `88e062a`.
 - The SVG generator script that produced `assets/*.svg` lived only in a cloud-session scratchpad and is **not in this repo**. Any future motion change means editing the SVGs directly or rebuilding the generator.
 - LinkedIn link has never been machine-verified (LinkedIn returns code 999 to bots).
-- Legacy files `Image.png` and `assets/systems-cube.svg` are on `main` but not referenced by the README. Left alone; no decision recorded.
+- Legacy files `Image.png` and `assets/systems-cube.svg` (never referenced by the README) are deleted in the cleanup PR on branch `claude/remove-legacy-files`: open, unmerged, waiting for Muhammad.
 
 ### 4. Single exact next step
 
-Muhammad reviews and merges the PR that adds this file.
+Muhammad reviews and merges the cleanup PR on branch `claude/remove-legacy-files` that deletes the two legacy files.
 
 ### 5. Decisions (do not re-litigate)
 
@@ -92,7 +92,7 @@ Muhammad reviews and merges the PR that adds this file.
 | Exact settled bio text (settled 2026-12-12) is not recorded in this repo | Muhammad | Leave the bio as it is; add the text here |
 | Spoken languages line (English, Urdu, Punjabi, all Native) came from LinkedIn and differs from older notes | Muhammad | Keep the LinkedIn version |
 | Does the Spotify music app have a repo that should appear on the profile? | Muhammad | Not on the profile |
-| Keep or remove unreferenced `Image.png` and `assets/systems-cube.svg`? | Muhammad | Leave them |
+| Keep or remove unreferenced `Image.png` and `assets/systems-cube.svg`? | Muhammad | Resolved 2026-12-12: remove. Both deleted in the cleanup PR |
 
 ### 10. Working agreements
 
@@ -104,11 +104,10 @@ Muhammad reviews and merges the PR that adds this file.
 ### 11. Artifacts index
 
 - `README.md`: the profile.
-- `assets/`: `banner.svg`, `btn-site.svg`, `btn-linkedin.svg`, `btn-email.svg`, `stat-1.svg` to `stat-4.svg`, `section-about.svg`, `section-experience.svg`, `section-stack.svg`, `section-work.svg`, `section-connect.svg`, `rule.svg` (14 in use), plus unreferenced `systems-cube.svg`.
-- `Image.png`: unreferenced.
+- `assets/`: `banner.svg`, `btn-site.svg`, `btn-linkedin.svg`, `btn-email.svg`, `stat-1.svg` to `stat-4.svg`, `section-about.svg`, `section-experience.svg`, `section-stack.svg`, `section-work.svg`, `section-connect.svg`, `rule.svg` (14, all in use).
 - `STATUS.md`: this file.
 
-### 12. Verification state (as of `868607e`)
+### 12. Verification state (as of `88e062a`)
 
 - Rendered README for `main` (GitHub API, HTML): 22 `<img>` tags; "Spotify" 0, "GPA" 0, "universe" 0; "Sep 2026 – Present" 0; Tech Fellow reads Jun – Aug 2025 · Sep – Nov 2026.
 - All 14 SVGs returned 200 from raw `main` and matched the committed files (checked after #2; `assets/` unchanged since `053dc30`).
@@ -145,6 +144,14 @@ TuneTrail: Educational maze coding game for kids — drag-and-drop commands teac
 ---
 
 ## PART B: Session log (newest on top)
+
+### 2026-12-12 (cleanup)
+
+- Agent: Claude Code, cloud session. Model ID is not recorded in this repo. Effort: capped.
+- Changed: on branch `claude/remove-legacy-files` from `main` at `88e062a`, deleted `Image.png` and `assets/systems-cube.svg`; updated STATUS.md sections 3, 4, 9, 11 and this log. One PR, open and unmerged.
+- Test state: `git grep` (case sensitive and insensitive, binary included) on `88e062a` found no reference to either file in `README.md` or `assets/`. The only hits were STATUS.md's own notes saying the files were unused; Muhammad ruled those notes are not references. No CI exists on this repo.
+- Not changed: `README.md`, the 14 SVGs in use, pins, repo descriptions, LinkedIn, the portfolio repo and site.
+- Resume point: Muhammad merges the cleanup PR, then work through the open questions in section 9.
 
 ### 2026-12-12
 
