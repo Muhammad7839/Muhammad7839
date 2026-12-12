@@ -207,7 +207,7 @@ Built an Android learning companion that explains common Kotlin structure and sy
 
 **CS Survival Quiz** (Kotlin, Jetpack Compose): timed quiz app with login, streak tracking, and persistent score history. [Video demo](https://youtu.be/TmylB9y1O68)<br />
 **Formula24** (JavaFX): card game where players build expressions that reach exactly 24, with an AI hint system that guides without giving the answer away. [Video demo](https://www.youtube.com/watch?v=KOG_xwrZXik)<br />
-**TuneTrail** (Kotlin, MVVM): Android music app that fetches real-time music data from the Spotify API, with 30+ songs, playback, search, and favorites, built with MediaPlayer, Room database, Glide, and Retrofit.
+**TuneTrail** (Kotlin, Jetpack Compose): educational coding game for children that guides a character through mazes with drag-and-drop coding commands, with SQLite progress tracking and parent progress reports.
 
 <p align="center"><img src="assets/rule.svg" width="800" alt="Divider" /></p>
 
